@@ -32,3 +32,6 @@ The original single-tree V4 animation, colors, typography, and timings are uncha
 - Up to 440 interactive stars are retained. Older settled stars recycle when the limit is reached. Firework particles are separately capped.
 - Supports mouse and touch, including multitouch. R restarts, F toggles fullscreen where supported. Refresh to restart on mobile. Resizing resets the interactive particles.
 - To update the original GitHub Pages site, replace its root index.html with this file. No external dependency or server is required.
+
+## V6 · Music
+The first click starts both the animation and an instrumental arrangement of Jingle Bells by James Lord Pierpont. This custom 75 BPM arrangement uses synthesized soft piano, harp, bass and bells. It loops after 89.6 seconds. The note button or M pauses and resumes the music. R resets the page. The audio is embedded in index.html, so that single file can replace V5 on GitHub Pages. The lowercase greeting is unchanged.
