@@ -22,3 +22,13 @@ Caveat Bold: SIL Open Font License; license and original font source provided in
 - Thirty-five stratified ornament destinations arranged around seven cloud levels; the bottom has more positions than the top. Projected overlap attenuates smoothly while the tree rotates.
 - The topmost white cloud radius is reduced from 31 to 22 world units.
 - Vertical background gradient: soft Tiffany-inspired turquoise at the top, original sky blue at the bottom.
+
+## Interactive finale (V5)
+The original single-tree V4 animation, colors, typography, and timings are unchanged. The interactive finale unlocks at 19.5 seconds, when the greeting is fully visible and the tree is rotating; the original ambient particles continue.
+
+- Click, hold, or drag above the bottom cloud area to produce a stream of soft pastel gradient stars without outlines, one every 80 ms per pointer.
+- Stars collide with the rotating tree's projected cloud outlines and the rasterized greeting letters, bounce, then settle into a pile along the bottom.
+- Click the bottom of the tree or anywhere below it to launch 1–3 little fireworks rising from the touch point. Holding repeats after 0.65 s. All emitters share a 0.55 s minimum firework launch interval.
+- Up to 440 interactive stars are retained. Older settled stars recycle when the limit is reached. Firework particles are separately capped.
+- Supports mouse and touch, including multitouch. R restarts, F toggles fullscreen where supported. Refresh to restart on mobile. Resizing resets the interactive particles.
+- To update the original GitHub Pages site, replace its root index.html with this file. No external dependency or server is required.
